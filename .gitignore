@@ -4,3 +4,6 @@ __pycache__/
 .env
 instance/
 .pytest_cache/
+/database.py
+/web_app/database.py
+/web_app/config.py
