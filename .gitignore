@@ -14,8 +14,9 @@ __pycache__/
 *.backup
 
 # Database configuration files
-/database.py
-/web_app/database.py
-
+database.py
+\web_app\database.py
+\web_app\config.py
+.env.example
 # Python cache
 .pytest_cache/
