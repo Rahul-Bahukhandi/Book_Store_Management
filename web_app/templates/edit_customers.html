@@ -11,7 +11,7 @@
                 <p class="subtitle">Update your customer information below.</p>
             </div>
 
-            <a href="{{ url_for('customers') }}" class="back-btn">
+            <a href="{{ url_for('customers.customers') }}" class="back-btn">
                 ← Back to Customers
             </a>
         </div>
@@ -29,7 +29,7 @@
             </div>
 
             <form
-                action="{{ url_for('update_customer', customer_id=customer[0]) }}"
+                action="{{ url_for('customers.update_customer', customer_id=customer[0]) }}"
                 method="POST"
             >
 
@@ -81,7 +81,7 @@
                 <!-- Buttons -->
                 <div class="form-actions">
 
-                    <a href="{{ url_for('customers') }}" class="cancel-btn">
+                    <a href="{{ url_for('customers.customers') }}" class="cancel-btn">
                         Cancel
                     </a>
 

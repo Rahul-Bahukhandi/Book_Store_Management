@@ -5,7 +5,7 @@
 
             <h2>Book Rentals</h2>
 
-            <a href="{{ url_for('dashboard') }}" class="rental-back-btn"> ← Back to Dashboard </a>
+            <a href="{{ url_for('dashboard.dashboard') }}" class="rental-back-btn"> ← Back to Dashboard </a>
 
         </header>
 
@@ -15,7 +15,7 @@
 
             <h2>Rent a Book</h2>
 
-            <form action="{{ url_for('add_rental') }}"
+            <form action="{{ url_for('rentals.add_rental') }}"
                   method="POST"
                   class="rental-form">
 
@@ -170,7 +170,7 @@
 
                                 {% if rental[8] == 'active' or rental[8] == 'overdue' %}
 
-                                    <form action="{{ url_for('return_rental', rental_id=rental[0]) }}"
+                                    <form action="{{ url_for('rentals.return_rental_route', rental_id=rental[0]) }}"
                                           method="POST"
                                           onsubmit="return confirm('Are you sure you want to return this book?')">
 
@@ -182,7 +182,7 @@
                                     </form>
 
 
-                                    <form action="{{ url_for('purchase_rental', rental_id=rental[0]) }}"
+                                    <form action="{{ url_for('rentals.purchase_rental_route', rental_id=rental[0]) }}"
                                           method="POST"
                                           onsubmit="return confirm('Confirm purchase? Customer will pay book price plus accumulated rent.')">
 

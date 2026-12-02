@@ -19,13 +19,13 @@
     <aside class="sidebar" id="sidebar">
         <h2 class="logo">BookStore</h2>
         <nav>
-            <a href="{{ url_for('dashboard') }}" class="{% if request.endpoint == 'dashboard' %}active{% endif %}">Dashboard</a>
-            <a href="{{ url_for('books') }}" class="{% if request.endpoint in ['books', 'edit_book'] %}active{% endif %}">Books</a>
-            <a href="{{ url_for('customers') }}" class="{% if request.endpoint in ['customers', 'edit_customer'] %}active{% endif %}">Customers</a>
-            <a href="{{ url_for('sales') }}" class="{% if request.endpoint in ['sales', 'view_sale_details'] %}active{% endif %}">Sales</a>
-            <a href="{{ url_for('rentals') }}" class="{% if request.endpoint == 'rentals' %}active{% endif %}">Book Rentals</a>
+            <a href="{{ url_for('dashboard.dashboard') }}" class="{% if request.endpoint == 'dashboard.dashboard' %}active{% endif %}">Dashboard</a>
+            <a href="{{ url_for('books.books') }}" class="{% if request.endpoint in ['books.books', 'books.edit_book'] %}active{% endif %}">Books</a>
+            <a href="{{ url_for('customers.customers') }}" class="{% if request.endpoint in ['customers.customers', 'customers.edit_customer'] %}active{% endif %}">Customers</a>
+            <a href="{{ url_for('sales.sales') }}" class="{% if request.endpoint in ['sales.sales', 'sales.view_sale_details'] %}active{% endif %}">Sales</a>
+            <a href="{{ url_for('rentals.rentals') }}" class="{% if request.endpoint == 'rentals.rentals' %}active{% endif %}">Book Rentals</a>
         </nav>
-        <a href="{{ url_for('admin_logout') }}" class="logout-btn"><span>↪</span> Logout</a>
+        <a href="{{ url_for('auth.admin_logout') }}" class="logout-btn"><span>↪</span> Logout</a>
     </aside>
     <main class="main-content">
         <div class="layout-menu-row">

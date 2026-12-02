@@ -10,7 +10,7 @@
           <p class="subtitle">Update your book information below.</p>
         </div>
 
-        <a href="{{ url_for('books') }}" class="back-btn"> ← Back to Books </a>
+        <a href="{{ url_for('books.books') }}" class="back-btn"> ← Back to Books </a>
       </div>
 
       <!-- Edit Form Card -->
@@ -25,7 +25,7 @@
         </div>
 
         <form
-          action="{{ url_for('update_book', book_id=book[0]) }}"
+          action="{{ url_for('books.update_book', book_id=book[0]) }}"
           method="POST"
         >
           <div class="form-grid">
@@ -98,7 +98,7 @@
 
           <!-- Buttons -->
           <div class="form-actions">
-            <a href="{{ url_for('books') }}" class="cancel-btn"> Cancel </a>
+            <a href="{{ url_for('books.books') }}" class="cancel-btn"> Cancel </a>
 
             <button type="submit" class="save-btn">Save Changes</button>
           </div>

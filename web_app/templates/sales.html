@@ -4,7 +4,7 @@
 <!-- Header -->
     <header class="topbar">
         <h2>Sales Management</h2>
-        <a href="{{ url_for('dashboard') }}" class="rental-back-btn"> ← Back to Dashboard </a>
+        <a href="{{ url_for('dashboard.dashboard') }}" class="rental-back-btn"> ← Back to Dashboard </a>
     </header>
 
 
@@ -134,7 +134,7 @@
 
         <!-- Search and Date Filter -->
         <form
-            action="{{ url_for('sales') }}"
+            action="{{ url_for('sales.sales') }}"
             method="GET"
             class="sales-filter-form">
 
@@ -192,7 +192,7 @@
 
 
                 <a
-                    href="{{ url_for('sales') }}"
+                    href="{{ url_for('sales.sales') }}"
                     class="back-btn">
 
                     Reset
@@ -239,7 +239,7 @@
                         <td>
 
                             <a
-                                href="{{ url_for('view_sale_details', sale_id=sale[0]) }}"
+                                href="{{ url_for('sales.view_sale_details', sale_id=sale[0]) }}"
                                 class="edit-btn">
 
                                 View Details

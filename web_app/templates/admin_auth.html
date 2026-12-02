@@ -54,7 +54,7 @@
             <!-- LOGIN FORM -->
             <form id="loginForm"
                   method="POST"
-                  action="{{ url_for('admin_login') }}">
+                  action="{{ url_for('auth.admin_login') }}">
 
                 <h3>Admin Login</h3>
 
@@ -82,7 +82,7 @@
             <!-- SIGN UP FORM -->
             <form id="signupForm"
                   method="POST"
-                  action="{{ url_for('admin_signup') }}"
+                  action="{{ url_for('auth.admin_signup') }}"
                   style="display: none;">
 
                 <h3>Create Admin Account</h3>
