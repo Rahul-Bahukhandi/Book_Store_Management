@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sql
+*.dump
+*.backup
+
+# Database configuration files
+/database.py
+/web_app/database.py
+
+# Python cache
+.pytest_cache/
