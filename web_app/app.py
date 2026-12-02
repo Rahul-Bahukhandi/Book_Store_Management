@@ -6,10 +6,11 @@ from flask import (
     url_for,
     session
 )
-
+ 
 from database import connect_db
 from decimal import Decimal
 from functools import wraps
+
 
 from werkzeug.security import generate_password_hash, check_password_hash
 
@@ -272,7 +273,6 @@ def books():
             ORDER BY category;
         """)
         categories = cursor.fetchall()
-
         return render_template(
             "books.html",
             books=book_list,
